@@ -1,1 +1,1 @@
-Following the data release protocol adopted by DOLOs (ICCV 2023), we provide the corresponding download instructions and annotation information.
+Following the data release protocols adopted by DOLOs (ICCV 2023) and other related datasets, we provide the corresponding video download information and annotations upon signing the data usage agreeme.
